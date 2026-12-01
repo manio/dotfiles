@@ -1,6 +1,7 @@
 alias ll='ls --color -la'
 
 # Git
+alias ga='git add'
 alias gc='git commit'
 alias gcp='git cherry-pick'
 alias gb='git branch'
